@@ -1,4 +1,4 @@
-resource "aws_security_group" "mysg" {
+resource "aws_security_group" "security_groups" {
   name        = "Terraform_sg"
   description = "EKS security group"
   vpc_id      = aws_vpc.myvpc.id
